@@ -1,5 +1,11 @@
 # Research
 
+## Related Programs
+
+Kids in Parks NPS Site - http://www.nps.gov/kids/
+Webrangers - http://www.nps.gov/webrangers/ - WebRangers is the "online extension of the Junior Ranger program."  There is a structure here that is similar in many ways to badging.
+
+
 # Workflow
 
 Super-simple, non-technical workflow for completion of activities to secure fee entrance pass:
